@@ -1,16 +1,11 @@
-# ODS e Justificativa
+## Conexão entre Cenas e ODS
+- **Cena 3 (Praça):** Criança tenta falar com idosa → **ODS 10 – Redução das Desigualdades** (inclusão de pessoas idosas).  
+- **Cena 5 (Praça):** Criança usa gestos, idosa responde → **ODS 10** (comunicação acessível).  
+- **Cena 7 (Prefeitura):** Prefeita cria regras de escuta → **ODS 16 – Instituições eficazes**.  
+- **Cena 8 (Ruas):** Oficinas de escuta ativa → **ODS 16** (cooperação e resolução de conflitos).  
+- **Cena 9 (Cidade à noite):** Pessoas voltam a conversar sem tradutor → **ODS 10 + 16** (igualdade + paz).  
 
-## ODS 10 – Redução das Desigualdades
-- Inclusão de todos, mesmo sem tecnologia.  
-- Fila organizada dando prioridade a idosos e estrangeiros.  
-- Gestos e desenhos permitem comunicação sem exclusão.
+## Integração dos ODS
+- ODS 10 garante que todos sejam incluídos, mesmo em situações de falha tecnológica.  
+- ODS 16 assegura que a convivência seja mediada por instituições justas e regras coletivas.  
 
-## ODS 16 – Paz, Justiça e Instituições Eficazes
-- Prefeita organiza regras de escuta ativa.  
-- Resolução pacífica de conflitos.  
-- Valorização do respeito às diferenças.
-
-## Ética e Público-alvo
-- Adequado a todas as idades.  
-- Linguagem acessível e sem ofensas.  
-- Foco em empatia, solidariedade e convivência.
