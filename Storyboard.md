@@ -5,7 +5,7 @@ Ela mostra uma cidade futurista que depende de tradutores automáticos. Quando o
 
 ---
 
-## Estrutura em Cenas (expandida)
+## Estrutura em Cenas 
 
 | Cena | Duração | Local         | Ação/Visual                            | Diálogo/Áudio                               | Objetivo             | ODS |
 |------|---------|--------------|----------------------------------------|---------------------------------------------|----------------------|-----|
