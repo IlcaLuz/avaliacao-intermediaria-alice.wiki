@@ -83,3 +83,12 @@ Cenas rápidas de 20 a 35 segundos → total de **3 a 5 minutos** de animação.
 **Explicação em texto:**  
 - Mostra o fluxo quando o tradutor falha e os personagens encontram outra forma de comunicação.  
 - Exemplo de **polimorfismo**: cada personagem reage de forma diferente ao mesmo problema.  
+
+## Conexão UML → Alice
+- O **Diagrama de Classes** definiu as heranças (Personagem → Criança, Idosa, Comerciante, Prefeita).  
+- O **Diagrama de Sequência** foi aplicado na cena do bug global.  
+- Os métodos descritos (falar, reagirFalha, traduzir) foram implementados no Alice com ações correspondentes.  
+- A **persistência de estado** do tradutor em "FALHANDO" foi reproduzida até o final, criando continuidade narrativa.  
+
+## Evidências
+*(Inserir aqui prints do Alice mostrando personagens, métodos e execução das cenas).*
