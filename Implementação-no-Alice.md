@@ -63,7 +63,9 @@ Cenas rápidas de 20 a 35 segundos → total de **3 a 5 minutos** de animação.
 # UML & Diagramas
 
 ## Diagrama de Classes
-📌 *Aqui inserir o diagrama de classes (em imagem .jpg ou .png).*  
+
+📌 [Diagramadeclasses](https://github.com/user-attachments/assets/93315c5b-b67c-499a-b7d8-ebad5f787327)
+
 
 **Explicação em texto:**  
 - **Herança:** Personagem → subclasses.  
@@ -75,7 +77,8 @@ Cenas rápidas de 20 a 35 segundos → total de **3 a 5 minutos** de animação.
 ---
 
 ## Diagrama de Sequência (Cena 3)
-📌 *Aqui inserir o diagrama de sequência (em imagem .jpg ou .png).*  
+📌 [Diagramadesequencia](https://github.com/user-attachments/assets/0ada123b-2925-4189-a87d-c54a2e9d0a08)
+  
 
 **Explicação em texto:**  
 - Mostra o fluxo quando o tradutor falha e os personagens encontram outra forma de comunicação.  
