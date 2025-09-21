@@ -20,9 +20,16 @@
 
 ---
 
-**Critérios de Avaliação atendidos:**
-- Criatividade e originalidade.  
-- Respeito aos princípios éticos.  
-- Adequação ao público-alvo.  
-- Uso de OO no Alice.  
-- Documentação clara em WIKI.
+## Cronograma
+
+| Etapa                          | Semana | Responsável            |
+|--------------------------------|--------|------------------------|
+| Criação do storyboard          | 1      | Roteiro                |
+| Definição de classes e objetos | 2      | Documentação (UML)     |
+| Implementação no Alice         | 3      | Animação               |
+| Documentação na Wiki           | 4      | Todos (revisão final)  |
+| Exportação do vídeo            | 5      | Animação + Revisão     |
+
+## Critérios de Avaliação
+Dessa forma, o projeto atende aos critérios estabelecidos pela disciplina, demonstrando não apenas o domínio técnico, mas também sensibilidade ética e alinhamento com os ODS.
+
