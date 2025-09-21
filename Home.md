@@ -1,7 +1,8 @@
 # 🎬 Avaliação Intermediária I – Storyboard e Animação
 
-Repositório criado para a **Avaliação Intermediária I** da disciplina de **Projeto de Software**.  
-Aqui está documentado todo o processo de criação do **Storyboard** e da **Animação no Alice**, incluindo planejamento, implementação e justificativa baseada nos **Objetivos de Desenvolvimento Sustentável (ODS)**.
+## Resumo do Projeto
+Este repositório documenta a criação da animação **"O Mundo que Parou de Ouvir"**, que utiliza conceitos de **Orientação a Objetos** no Alice e conecta a narrativa aos **Objetivos de Desenvolvimento Sustentável (ODS)**.  
+A proposta mostra que a empatia e a escuta ativa são mais poderosas que qualquer tecnologia.
 
 ---
 
@@ -13,15 +14,12 @@ Aqui está documentado todo o processo de criação do **Storyboard** e da **Ani
 
 ---
 
-## 📚 Estrutura do Repositório
-- **Wiki** → Contém toda a documentação detalhada:
-  - Objetivo e Mensagem
-  - Storyboard
-  - Implementação no Alice (OO e UML)
-  - ODS e Justificativa
-  - Planejamento e Entrega
-- **Vídeo da Animação** (exportado do Alice) → será anexado após finalização
-- **Diagramas UML** → explicação dos conceitos de Orientação a Objetos
+## Estrutura do Repositório
+- [Objetivo e Mensagem](./Objetivo-e-Mensagem)  
+- [Storyboard](./Storyboard)  
+- [Implementação no Alice](./Implementação-no-Alice)  
+- [ODS e Justificativa](./ODS-e-Justificativa)  
+- [Planejamento e Entrega](./Planejamento-e-Entrega)  
 
 ---
 
