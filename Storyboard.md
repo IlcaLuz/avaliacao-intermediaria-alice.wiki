@@ -5,29 +5,19 @@ Ela mostra uma cidade futurista que depende de tradutores automáticos. Quando o
 
 ---
 
-## Estrutura em Cenas
+## Estrutura em Cenas (expandida)
 
-| Cena | Duração | Local | Ação/Visual | Diálogo/Áudio | Objetivo |
-|------|----------|-------|-------------|---------------|----------|
-| 1 | 0:20 | Avenida futurista | Pessoas usam dispositivos de tradução | Narrador: “Ninguém mais precisava se esforçar para ouvir.” | Introdução |
-| 2 | 0:25 | Mercado | Comerciante vende, tudo rápido | Bipes/tradução automática | Mostrar dependência |
-| 3 | 0:30 | Praça | Criança tenta falar com Idosa | Tela mostra “???” | Conflito inicial |
-| 4 | 0:35 | Cidade | Pessoas discutem sem entender nada | Sons confusos | Bug global |
-| 5 | 0:30 | Praça | Criança desenha para se comunicar | Idosa sorri e responde com gesto | Início da solução |
-| 6 | 0:35 | Mercado | Comerciante cria cartazes com ícones | Fila organizada | Cooperação |
-| 7 | 0:35 | Prefeitura | Prefeita apresenta “Regras de Escuta” | Multidão acena | Instituições eficazes |
-| 8 | 0:30 | Ruas | Oficinas de escuta ativa com crianças | Narrador: “A paz começou quando todos aprenderam a ouvir.” | Transformação |
-| 9 | 0:30 | Cidade à noite | Pessoas voltam a conversar sem tradutor | “Você me ouve?” “Sim.” | Resolução |
-| 10 | 0:20 | Cartela final | Mensagem com os ODS | Música suave | Encerramento |
+| Cena | Duração | Local         | Ação/Visual                            | Diálogo/Áudio                               | Objetivo             | ODS |
+|------|---------|--------------|----------------------------------------|---------------------------------------------|----------------------|-----|
+| 1    | 0:20    | Avenida fut. | Pessoas usam tradutores                | Narrador: “Ninguém mais competente…”         | Introdução           | —   |
+| 2    | 0:25    | Mercado       | Comércio rápido                        | Sons de tradução                            | Mostrar dependência  | —   |
+| 3    | 0:30    | Praça         | Criança tenta falar com idosa          | Tela mostra “???”                           | Conflito inicial     | ODS 10 |
+| 5    | 0:30    | Praça         | Criança usa gesto, idosa responde      | Gesto é compreendido                        | Início da solução    | ODS 10 |
+| 7    | 0:35    | Prefeitura    | Prefeita apresenta “Regras de Escuta” | Multidão acena                              | Instituições eficazes| ODS 16 |
+| 8    | 0:30    | Ruas          | Oficinas de escuta ativa               | Narrador: “A paz começou quando…”           | Transformação        | ODS 16 |
+| 9    | 0:30    | Cidade à noite| Pessoas voltam a conversar sem tradutor| “Você me ouviu?” “Sim.”                     | Resolução            | ODS 10+16 |
+| 10   | 0:20    | Cartela final | Mensagem com os ODS                    | Música suave                                | Encerramento         | ODS 10+16 |
 
----
+## Mensagem Final na tela
+“ODS 10 e 16: Reduzir desigualdades e promover a paz começam quando todos têm voz.”
 
-## Paleta Visual
-- Ícones grandes e coloridos para gestos/cartazes.  
-- Cenários futuristas simples (rua, praça, prefeitura).  
-- Movimentos suaves e câmera estável.  
-
-## Trilha Sonora
-- Sons eletrônicos de tradução.  
-- Silêncio durante o bug.  
-- Música leve no encerramento.
