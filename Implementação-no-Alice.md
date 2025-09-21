@@ -24,12 +24,16 @@
 
 - **Abstração:**  
   O método `traduzir()` representa de forma simples o funcionamento do tradutor automático.  
+
 - **Encapsulamento:**  
   Emoção e idioma são atributos privados, acessados apenas por métodos.  
+
 - **Herança:**  
   `Personagem` é a superclasse; Criança, Idosa, Comerciante e Prefeita são subclasses.  
+
 - **Polimorfismo:**  
   O método `reagirFalha()` é implementado de forma diferente em cada subclasse.  
+
 - **Persistência de Estado:**  
   Quando o bug acontece, o `statusTradutor` permanece alterado (FALHANDO) até a resolução no final.  
 
@@ -43,7 +47,7 @@
 - **Gatilho de Bug:**  
   `statusTradutor = "FALHANDO"`  
 
-- **Override do método reagirFalha():**  
+- **Sobrescrita do método reagirFalha():**  
   - Criança → gesto/desenho  
   - Idosa → fala lentamente  
   - Comerciante → usa cartazes  
@@ -52,87 +56,27 @@
 ---
 
 ## Duração
-Cenas rápidas de 20 a 35 segundos → total de **3 a 5 minutos** de animação.
+Cenas rápidas de 20 a 35 segundos → total de **3 a 5 minutos** de animação.  
 
 ---
 
 # UML & Diagramas
 
-## Diagrama de Classes (texto)
+## Diagrama de Classes
+📌 *Aqui inserir o diagrama de classes (em imagem .jpg ou .png).*  
 
-        +------------------+
-        |    Personagem    |
-        |------------------|
-        | nome             |
-        | idioma           |
-        | emocao           |
-        | temDispositivo   |
-        |------------------|
-        | falar()          |
-        | ouvir()          |
-        | reagirFalha()    |
-        +------------------+
-              / |  |  \
-             /  |  |   \
-            /   |  |    \
-           v    v  v     v
-   +---------+ +-------+ +-----------+ +---------+
-   | Criança | | Idosa | | Comercian.| | Prefeita|
-   +---------+ +-------+ +-----------+ +---------+
-<html><head></head><body>
-DispositivoTradutor
---
-status
-idiomaPadrao
-----------------------
-traduzir()
-+----------------------+
-
-</body></html>
-
-<html><head></head><body>
-Cidade
---
-cairBug()
-restaurar()
-+-----------+
-
-</body></html>
-
-
-### Explicação
+**Explicação em texto:**  
 - **Herança:** Personagem → subclasses.  
 - **Polimorfismo:** `reagirFalha()` diferente para cada personagem.  
 - **Encapsulamento:** atributos como emoção são privados, acessados via métodos.  
 - **Abstração:** `traduzir()` é uma versão simplificada da tradução.  
-- **Persistência de Estado:** `statusTradutor` continua em falha até o final.
+- **Persistência de Estado:** `statusTradutor` continua em falha até o final.  
 
 ---
 
 ## Diagrama de Sequência (Cena 3)
+📌 *Aqui inserir o diagrama de sequência (em imagem .jpg ou .png).*  
 
-
-### Explicação
-- **Herança:** Personagem → subclasses.  
-- **Polimorfismo:** `reagirFalha()` diferente para cada personagem.  
-- **Encapsulamento:** atributos como emoção são privados, acessados via métodos.  
-- **Abstração:** `traduzir()` é uma versão simplificada da tradução.  
-- **Persistência de Estado:** `statusTradutor` continua em falha até o final.
-
----
-
-## Diagrama de Sequência (Cena 3)
-
-Criança -> DispositivoTradutor : traduzir("Olá")
-DispositivoTradutor -> Criança : erro("???")
-Criança -> Idosa : gesto(desenho)
-Idosa -> Criança : confirmar(gesto)
-
-
-### Explicação
-Mostra o fluxo quando o tradutor falha e os personagens encontram outra forma de comunicação.  
-Exemplo de **polimorfismo**: cada personagem reage de forma diferente ao mesmo problema.
-
-### Explicação
-Mostra o fluxo quando o tradutor falha e os personagens encontram outra forma de comunicação.  
-Exemplo de **polimorfismo**: cada personagem reage de forma diferente ao mesmo problema.
+**Explicação em texto:**  
+- Mostra o fluxo quando o tradutor falha e os personagens encontram outra forma de comunicação.  
+- Exemplo de **polimorfismo**: cada personagem reage de forma diferente ao mesmo problema.  
