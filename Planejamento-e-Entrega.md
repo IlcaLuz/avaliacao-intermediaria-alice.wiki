@@ -1,82 +1,78 @@
-Checklist da WIKI (pronto para colar)
-1. Página inicial da WIKI
+1. Objetivo
 
-Título: Parte Prática – Animação “O Mundo que Parou de Ouvir”
+Desenvolver a animação “O Mundo que Parou de Ouvir” no Alice 3, baseada nos ODS 10 (Redução das Desigualdades) e ODS 16 (Paz, Justiça e Instituições Eficazes).
+A animação terá duração aproximada de 4 minutos, apresentando uma narrativa lúdica e acessível a todas as idades, promovendo empatia, escuta ativa e respeito às diferenças.
 
-Objetivo: Storyboard de 3–5 min abordando ODS 10 e 16 com ênfase em empatia e escuta ativa.
+2. Cronograma de Trabalho
 
-Link ODS: https://brasil.un.org/pt-br/sdgs/
+Dia 1 – Storyboard e Preparação
 
-Resumo (sinopse): (colar o resumo do topo)
+Finalização do storyboard com cenas e falas curtas.
 
-Equipe: (se for dupla, nomes e papéis)
+Definição dos personagens e cenários necessários.
 
-2. Storyboard (texto + imagens)
+Criação dos diagramas UML (classes e sequência) no draw.io.
 
-Cenas 1–6: descrição visual, ações e falas curtas (usar a seção “Roteiro” acima).
+Dia 2 – Estruturação no Alice
 
-Imagens: adicionar JPEGs dos quadros (draw.io / papel).
+Importar cenários e personagens.
 
-3. Planejamento de Implementação (Alice)
+Criar classes e métodos básicos no Alice (Personagem, DispositivoTradutor, Pictograma, etc).
 
-Assets necessários: cidade, mercado, banco de praça, personagens (Lia, Dona Amélia, Comerciante, Multidão), ícones/pictogramas, som ambiente leve.
+Programar a Cena 1 (introdução) e Cena 2 (bug inicial).
 
-Eventos: BugGlobal, Virada (gestos), Epílogo (reinício).
+Dia 3 – Desenvolvimento das Cenas
 
-Cronograma:
+Implementar Cena 3 (caos) e Cena 4 (virada com gestos e pictogramas).
 
-Dia 1: storyboard final e assets;
+Inserir diálogos, expressões faciais e movimentos.
 
-Dia 2: montar cenas 1–3;
+Criar eventos como cairBugGlobal().
 
-Dia 3: cenas 4–6, testes;
+Dia 4 – Finalização
 
-Dia 4: ajustes de tempo e export.
+Implementar Cena 5 (reconciliação) e Cena 6 (epílogo).
 
-4. UML (texto + diagrama)
+Ajustar duração para ficar entre 3–5 minutos.
 
-Diagrama de Classes: (inserir imagem JPEG do draw.io)
+Adicionar narração, sons e mensagens finais com os ODS.
 
-Dicionário de Classes (texto):
+Revisar coerência entre storyboard, código no Alice e diagramas UML.
 
-Personagem: representa qualquer cidadão; controla movimento, olhar e fala.
+3. Entregáveis
 
-Crianca: conduz a mudança social via gestos e desenhos.
+Storyboard: texto + imagens ilustrativas das 6 cenas.
 
-Idosa: evidencia barreira de acessibilidade auditiva.
+Implementação no Alice: projeto contendo a animação funcional.
 
-Comerciante: modela interação econômica e resolução de conflito.
+UML e Diagramas:
 
-DispositivoTradutor: mediação tecnológica que falha; estados ON/OFF/ERRO.
+Diagrama de Classes (representando herança, associações e multiplicidades).
 
-Pictograma: elemento visual para comunicação alternativa.
+Diagrama de Sequência (Cena 3 – bug e virada).
 
-Multidao: agrega comportamentos coletivos (ruído, ordem).
+Documentação na Wiki:
 
-5. Conceitos de OO (exemplos no projeto)
+Objetivo e mensagem.
 
-Abstração: métodos traduzir, falhar, reiniciar simplificam o sistema.
+Justificativa ligada aos ODS.
 
-Encapsulamento: emoção e status acessados por métodos; não expostos diretamente.
+Implementação no Alice (classes, objetos, conceitos OO, eventos).
 
-Herança: Crianca, Idosa, Comerciante especializam Personagem.
+Planejamento e Entrega (este roteiro).
 
-Polimorfismo: gesticular() varia: “ensinar”, “pedir”, “indicar preço”.
+Storyboard detalhado.
 
-Persistência de Estado: erro global mantém cidade em caos até intervenção social.
+4. Critérios de Avaliação
 
-6. Ética, Público e ODS
+Criatividade e originalidade da história.
 
-Público-alvo: todas as idades; linguagem lúdica.
+Clareza e organização do storyboard.
 
-Princípios éticos: empatia, solidariedade, respeito às diferenças culturais e geracionais.
+Aplicação correta dos conceitos de Orientação a Objetos.
 
-ODS 10: inclusão de diferentes idades/idiomas; acessibilidade por pictogramas.
+Respeito aos princípios éticos e de boa convivência.
 
-ODS 16: mediação pacífica de conflitos; instituições locais adotam cartazes multilíngues.
+Adequação ao público-alvo.
 
-7. Entrega
-
-Link do repositório/WIKI: (colar o link do seu GitHub Wiki)
-
-Créditos de mídia: indicar fontes de sons/imagens livres, se usar.
+Documentação completa e ilustrada na Wiki.
