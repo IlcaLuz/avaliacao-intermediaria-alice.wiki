@@ -1,91 +1,82 @@
-📌 Planejamento e Entrega
-Etapas
+Checklist da WIKI (pronto para colar)
+1. Página inicial da WIKI
 
-Criação do storyboard.
+Título: Parte Prática – Animação “O Mundo que Parou de Ouvir”
 
-Definição de classes, objetos e métodos.
+Objetivo: Storyboard de 3–5 min abordando ODS 10 e 16 com ênfase em empatia e escuta ativa.
 
-Implementação no Alice.
+Link ODS: https://brasil.un.org/pt-br/sdgs/
 
-Documentação na Wiki.
+Resumo (sinopse): (colar o resumo do topo)
 
-Exportação do vídeo.
+Equipe: (se for dupla, nomes e papéis)
 
-Papéis
+2. Storyboard (texto + imagens)
 
-Roteiro: definição da narrativa e storyboard.
+Cenas 1–6: descrição visual, ações e falas curtas (usar a seção “Roteiro” acima).
 
-Animação: construção no Alice (cenas, personagens e movimentos).
+Imagens: adicionar JPEGs dos quadros (draw.io / papel).
 
-Documentação: Wiki e diagramas UML.
+3. Planejamento de Implementação (Alice)
 
-Entregáveis
+Assets necessários: cidade, mercado, banco de praça, personagens (Lia, Dona Amélia, Comerciante, Multidão), ícones/pictogramas, som ambiente leve.
 
-Storyboard (esta Wiki).
+Eventos: BugGlobal, Virada (gestos), Epílogo (reinício).
 
-Animação (vídeo de 3 a 5 minutos).
+Cronograma:
 
-Arquivo do projeto Alice (.a3p).
+Dia 1: storyboard final e assets;
 
-UML explicando os conceitos de Orientação a Objetos.
+Dia 2: montar cenas 1–3;
 
-Relatório final com justificativa dos ODS.
+Dia 3: cenas 4–6, testes;
 
-Planejamento de Implementação no Alice
-1. Definição de Classes e Objetos
+Dia 4: ajustes de tempo e export.
 
-Personagem (superclasse)
+4. UML (texto + diagrama)
 
-Atributos: nome, idade, emocao.
+Diagrama de Classes: (inserir imagem JPEG do draw.io)
 
-Métodos: gesticular(), virarPara(), andar().
+Dicionário de Classes (texto):
 
-Subclasses de Personagem
+Personagem: representa qualquer cidadão; controla movimento, olhar e fala.
 
-Criança → reage com gestos rápidos.
+Crianca: conduz a mudança social via gestos e desenhos.
 
-Idosa → reage lentamente.
+Idosa: evidencia barreira de acessibilidade auditiva.
 
-Morador → mostra impaciência e depois cooperação.
+Comerciante: modela interação econômica e resolução de conflito.
 
-Professor → organiza pela escuta.
+DispositivoTradutor: mediação tecnológica que falha; estados ON/OFF/ERRO.
 
-Prefeita → reforça regras coletivas.
+Pictograma: elemento visual para comunicação alternativa.
 
-Cidade (cenário único)
+Multidao: agrega comportamentos coletivos (ruído, ordem).
 
-Método: cairBugGlobal() (erro que gera a confusão).
+5. Conceitos de OO (exemplos no projeto)
 
-2. Aplicação dos Conceitos de Orientação a Objetos
+Abstração: métodos traduzir, falhar, reiniciar simplificam o sistema.
 
-Herança: todos os personagens herdam de Personagem.
+Encapsulamento: emoção e status acessados por métodos; não expostos diretamente.
 
-Polimorfismo: cada personagem reage de forma diferente ao mesmo gesto de confusão.
+Herança: Crianca, Idosa, Comerciante especializam Personagem.
 
-Encapsulamento: atributos como emocao controlados por métodos.
+Polimorfismo: gesticular() varia: “ensinar”, “pedir”, “indicar preço”.
 
-Abstração: usamos métodos simples (gesticular, andar) para representar ações complexas.
+Persistência de Estado: erro global mantém cidade em caos até intervenção social.
 
-Persistência de Estado: a confusão continua até a prefeita intervir.
+6. Ética, Público e ODS
 
-Cronograma
+Público-alvo: todas as idades; linguagem lúdica.
 
-Semana 1 → Storyboard.
+Princípios éticos: empatia, solidariedade, respeito às diferenças culturais e geracionais.
 
-Semana 2 → Definição de classes/objetos.
+ODS 10: inclusão de diferentes idades/idiomas; acessibilidade por pictogramas.
 
-Semana 3 → Implementação no Alice.
+ODS 16: mediação pacífica de conflitos; instituições locais adotam cartazes multilíngues.
 
-Semana 4 → Documentação na Wiki.
+7. Entrega
 
-Semana 5 → Exportação do vídeo + revisão.
+Link do repositório/WIKI: (colar o link do seu GitHub Wiki)
 
-Critérios de Avaliação
-
-Criatividade e originalidade.
-
-Clareza e organização do storyboard.
-
-Respeito aos princípios éticos e adequação ao público.
-
-Aplicação correta dos conceitos de Orientação a Objetos.
+Créditos de mídia: indicar fontes de sons/imagens livres, se usar.
